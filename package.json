@@ -1,0 +1,47 @@
+{
+   "name": "typescript-api",
+   "version": "1.0.0",
+   "description": "Typescript Node.js API",
+   "keywords": [
+      "nodejs",
+      "typescript",
+      "api"
+   ],
+   "homepage": "https://github.com/norsolini/node-typescript-api#readme",
+   "bugs": {
+      "url": "https://github.com/norsolini/node-typescript-api/issues"
+   },
+   "repository": {
+      "type": "git",
+      "url": "git+https://github.com/norsolini/node-typescript-api.git"
+   },
+   "license": "ISC",
+   "author": "Nivaldo Orsolini",
+   "type": "commonjs",
+   "main": "index.js",
+   "scripts": {
+      "build": "tsc",
+      "start": "yarn build && node dist/src/index.js",
+      "start:local": "ts-node-dev src/index.ts",
+      "test": "echo \"Error: no test specified\" && exit 1",
+      "test:functional": "jest --projects ./test --runInBand",
+      "lint": "eslint ./src ./test --ext .ts",
+      "lint-fix": "eslint ./src ./test --ext .ts --fix"
+   },
+   "devDependencies": {
+      "@types/module-alias": "^2.0.4",
+      "@types/node": "^25.9.1",
+      "@types/supertest": "^7.2.0",
+      "@typescript-eslint/eslint-plugin": "^8.60.1",
+      "@typescript-eslint/parser": "^8.60.1",
+      "eslint": "8",
+      "jest": "^30.4.2",
+      "supertest": "^7.2.2",
+      "ts-jest": "^29.4.11",
+      "ts-node-dev": "^2.0.0",
+      "typescript": "^6.0.3"
+   },
+   "dependencies": {
+      "module-alias": "^2.3.4"
+   }
+}
